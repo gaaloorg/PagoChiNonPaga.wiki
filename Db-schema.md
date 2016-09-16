@@ -28,7 +28,7 @@ sito web
 facebook
 descrizione
 coordinate gmaps
-attivo
+abilitato
 congelato
 
 #Prodotto:
