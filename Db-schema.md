@@ -1,4 +1,4 @@
-![](http://s15.postimg.org/ivbt95qhz/models.png)
+![](http://s15.postimg.org/ge021w6ll/models.png?dl=1)
 # Utente:
 CF
 nome
