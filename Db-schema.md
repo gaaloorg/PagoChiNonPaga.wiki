@@ -1,4 +1,5 @@
 ![](https://s30.postimg.org/e5frs0y9d/models_complete_1.png)
+[Link allo Schema](https://postimg.org/image/bo40krect/)
 # Utente:
 CF
 nome
